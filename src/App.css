@@ -1,0 +1,117 @@
+.App {
+  text-align: center;
+}
+
+.border{
+  border-style: solid;
+  border-radius: 5%;
+  height: 50px;
+  width: 100%;
+}
+.side{
+  border-style: solid;
+  border-radius: 5%;
+  height: 50px;
+  width: 100%; 
+}
+
+.radius{
+  border-style: solid;
+  height: 660px;
+  width: 10%;
+  margin: 0.1%;
+
+}
+
+.style{
+  border-style: solid;
+  height: 660px;
+  width: 50%;
+  float: right;
+  padding-left: 39%;
+  margin-top: -45.2%;
+
+
+}
+
+.form{
+  border-style: solid;
+  height:280px;
+  width: 60%;
+  margin: 10%;
+  border-radius: 4%;
+}
+.Name{
+  height: 12%;
+  width: 90% ;
+  margin: 3%;
+  text-align: center;
+  font-size: larger;
+  
+}
+
+.Mobile_No{
+  height: 12%;
+  width: 90% ;
+  margin: 3%;
+  text-align: center;
+  font-size: larger;
+}
+ .E-mail{
+  height: 12%;
+  width: 90% ;
+  margin: 3%;
+  text-align: center;
+  font-size: larger;
+  
+ }
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.date{
+  height: 12%;
+  width: 90% ;
+  margin: 3%;
+  text-align: center;
+  font-size: larger;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: rgb(50, 123, 226);
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.blank{
+  color: red;
+}
+.welcome{
+  text-align: center;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
